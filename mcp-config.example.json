@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "jen-local": {
+      "command": "node",
+      "args": ["C:\\Users\\davis\\Jen\\dist\\src\\index.js"],
+      "env": {
+        "JEN_DATA_DIR": "C:\\Users\\davis\\Jen\\data",
+        "JEN_PROJECTS_ROOT": "C:\\Users\\davis\\Jen\\projetos",
+        "JEN_ALLOWED_ROOTS": "D:\\Jobs"
+      }
+    }
+  }
+}

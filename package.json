@@ -1,0 +1,27 @@
+{
+  "name": "jen-assistant",
+  "version": "1.1.0",
+  "description": "Jen — Super Assistente Privada local-first (Secretária, Produtor, Foco, Finanças e Chat Inteligente).",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "serve": "node dist/src/api/start-api.js",
+    "cli": "node dist/src/cli.js",
+    "test": "npm run build && node --test \"dist/tests/*.test.js\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "playwright-core": "^1.66.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  }
+}
